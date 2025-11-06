@@ -1,0 +1,11 @@
+{
+  "name": "inhaca-activation",
+  "type": "module",
+  "dependencies": {
+    "express": "^4.19.2",
+    "google-spreadsheet": "^4.1.1"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
